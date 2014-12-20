@@ -1,6 +1,4 @@
-Welcome to the d8drupalua wiki!
-
-# Ansible Vagrant profile for Drupal.ua project
+Vagrant profile for Drupal.ua project
 
 ## Background
 
