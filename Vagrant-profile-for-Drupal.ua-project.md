@@ -15,7 +15,7 @@ To use the vagrant file, you will need to have done the following:
   1. Download and Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
   2. Download and Install [Vagrant](http://downloads.vagrantup.com/)
   3. Install [Ansible]([guide for installing Ansible](http://docs.ansible.com/intro_installation.html)).
-  4. Install [NFS server]  (sudo apt-get install nfs-server nfs-client)
+  4. Install [NFS server]  ( `sudo apt-get install nfs-server nfs-client` )
   5. Open a shell prompt and cd into the folder containing the `Vagrantfile`.
   6. Deploy mysql dump file db.sql the folder containing the `Vagrantfile`.
   7. This Ansible playbook uses a variety of roles to configure the Drupal enviroment.
